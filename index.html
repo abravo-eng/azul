@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explorá las últimas novedades de Adidas: zapatillas, ropa y accesorios deportivos.">
+  <title>adidas | Impossible is Nothing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">ENVÍO GRATIS EN COMPRAS SUPERIORES A $120.000</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Adidas inicio"><img src="imagenes/logo.svg" alt="adidas"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#novedades">NOVEDADES</a><a href="#hombre">HOMBRE</a><a href="#mujer">MUJER</a><a href="#deportes">DEPORTES</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search"><input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos"><span>⌕</span></label>
+      <button class="icon-btn" aria-label="Favoritos">♡</button>
+      <button class="icon-btn cart-btn" id="cartButton" aria-label="Carrito">♧ <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COLECCIÓN ORIGINALS</p>
+        <h1>EL ESTILO<br>NO SE DETIENE.</h1>
+        <p>Clásicos que marcan el ritmo. Descubrí prendas y zapatillas para expresarte a tu manera.</p>
+        <a class="btn btn-light" href="#novedades">COMPRAR AHORA <span>↗</span></a>
+      </div>
+      <div class="hero-art"><img src="imagenes/hero-shoe.svg" alt="Ilustración de zapatilla deportiva Adidas"></div>
+      <div class="hero-index">01 / 03</div>
+    </section>
+
+    <section class="category-strip" id="deportes">
+      <a class="category-card" href="#hombre"><img src="imagenes/category-running.svg" alt=""><span>RUNNING <b>↗</b></span></a>
+      <a class="category-card" href="#mujer"><img src="imagenes/category-originals.svg" alt=""><span>ORIGINALS <b>↗</b></span></a>
+      <a class="category-card" href="#novedades"><img src="imagenes/category-training.svg" alt=""><span>TRAINING <b>↗</b></span></a>
+    </section>
+
+    <section class="products-section" id="novedades">
+      <div class="section-heading"><div><p class="eyebrow">SELECCIÓN ADIDAS</p><h2>LO NUEVO</h2></div><a class="text-link" href="#productos">VER TODO ↗</a></div>
+      <div class="filters"><button class="filter active" data-filter="all">TODOS</button><button class="filter" data-filter="calzado">CALZADO</button><button class="filter" data-filter="ropa">ROPA</button><button class="filter" data-filter="accesorios">ACCESORIOS</button></div>
+      <div class="product-grid" id="productos">
+        <article class="product" data-category="calzado" data-name="zapatillas street runner">
+          <div class="product-image"><span class="tag">NUEVO</span><button class="heart" aria-label="Agregar a favoritos">♡</button><img src="imagenes/product-runner.svg" alt="Zapatilla Street Runner"></div>
+          <div class="product-info"><div><h3>Street Runner</h3><p>Zapatillas Originals</p></div><strong>$149.999</strong></div>
+          <button class="add-button" data-product="Street Runner">AGREGAR AL CARRITO +</button>
+        </article>
+        <article class="product" data-category="ropa" data-name="campera essentials">
+          <div class="product-image"><span class="tag dark">CLÁSICO</span><button class="heart" aria-label="Agregar a favoritos">♡</button><img src="imagenes/product-jacket.svg" alt="Campera deportiva Essentials"></div>
+          <div class="product-info"><div><h3>Campera Essentials</h3><p>Ropa deportiva</p></div><strong>$119.999</strong></div>
+          <button class="add-button" data-product="Campera Essentials">AGREGAR AL CARRITO +</button>
+        </article>
+        <article class="product" data-category="calzado" data-name="zapatillas court">
+          <div class="product-image"><span class="tag">DESTACADO</span><button class="heart" aria-label="Agregar a favoritos">♡</button><img src="imagenes/product-court.svg" alt="Zapatilla Court"></div>
+          <div class="product-info"><div><h3>Court Classic</h3><p>Zapatillas Originals</p></div><strong>$134.999</strong></div>
+          <button class="add-button" data-product="Court Classic">AGREGAR AL CARRITO +</button>
+        </article>
+        <article class="product" data-category="accesorios" data-name="mochila classic">
+          <div class="product-image"><button class="heart" aria-label="Agregar a favoritos">♡</button><img src="imagenes/product-backpack.svg" alt="Mochila Classic"></div>
+          <div class="product-info"><div><h3>Mochila Classic</h3><p>Accesorios</p></div><strong>$69.999</strong></div>
+          <button class="add-button" data-product="Mochila Classic">AGREGAR AL CARRITO +</button>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No encontramos productos con esa búsqueda.</p>
+    </section>
+
+    <section class="statement" id="hombre"><p class="eyebrow">ADIDAS SPORTSWEAR</p><h2>IMPOSSIBLE<br><span>IS NOTHING.</span></h2><a class="btn btn-dark" href="#novedades">DESCUBRÍ LA COLECCIÓN ↗</a></section>
+    <section class="newsletter" id="mujer"><div><p class="eyebrow">ADIDAS NEWSLETTER</p><h2>NO TE PIERDAS<br>LO QUE VIENE.</h2></div><form id="newsletterForm"><label for="email">Recibí novedades y lanzamientos</label><div class="email-row"><input type="email" id="email" placeholder="Tu email" required><button type="submit">SUSCRIBIRME ↗</button></div><small id="newsletterMessage">Al suscribirte aceptás recibir novedades de la marca.</small></form></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><img src="imagenes/logo-white.svg" alt="adidas"></a><div><a href="#novedades">Productos</a><a href="#deportes">Deportes</a><a href="#mujer">Newsletter</a></div><p>© 2026 Concepto visual educativo. Sitio no oficial ni afiliado a adidas.</p></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+ADIDAS - SITIO WEB DEMOSTRATIVO
+================================
+
+Archivos:
+- index.html: estructura de la página.
+- style.css: estilos y diseño adaptable a celulares.
+- script.js: menú móvil, filtros, búsqueda, favoritos, carrito y newsletter.
+- imagenes/: ilustraciones SVG locales utilizadas por el sitio.
+
+Cómo abrir:
+1. Descomprimí el archivo ZIP.
+2. Entrá en la carpeta adidas_web.
+3. Abrí index.html con Chrome, Firefox o Edge.
+
+Nota:
+Es un proyecto conceptual/educativo no oficial y no afiliado a adidas.
+Los precios y productos son demostrativos. La tipografía requiere conexión a
+internet para cargarse desde Google Fonts; el resto de los recursos visuales
+está incluido en la carpeta imagenes.
